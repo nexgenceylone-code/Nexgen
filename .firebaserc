@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "nexgen-b2"
+  },
+  "targets": {
+    "nexgen-b2": {
+      "firestore": {
+        "my_target": [
+          "production"
+        ]
+      }
+    }
+  }
+}

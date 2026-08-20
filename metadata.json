@@ -1,0 +1,6 @@
+{
+  "name": "NEXGEN Global B2B Suite",
+  "description": "NEXGEN Matrix™: Authoritative LIVE-DATA-ONLY production trade intelligence system. Strictly prohibits synthetic data fabrication, operating exclusively on verified live commercial signals and settled revenue events.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

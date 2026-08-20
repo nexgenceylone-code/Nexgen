@@ -1,0 +1,14 @@
+{
+  "SENDGRID_API_KEY": "ඔයාගේ_සෙන්ඩග්‍රිඩ්_කී_එක",
+  "EMAIL_FROM": "ඔයාගේ_සෙන්ඩග්‍රිඩ්_ඊමේල්_ලිපිනය",
+  "TWILIO_ACCOUNT_SID": "ඔයාගේ_SID",
+  "TWILIO_AUTH_TOKEN": "ඔයාගේ_Token",
+  "MYSQL_HOST": "localhost",
+  "MYSQL_USER": "cpanel_user",
+  "MYSQL_PASSWORD": "db_password",
+  "MYSQL_DATABASE": "nexgen_db",
+  "FIREBASE_PROJECT_ID": "ඔයාගේ_ෆයර්බේස්_ID",
+  "FIREBASE_CLIENT_EMAIL": "ඔයාගේ_Service_Account_Email",
+  "FIREBASE_PRIVATE_KEY": "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----",
+  "GEMINI_API_KEY": "ඔයාගේ_AI_Key"
+}

@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "Supplier": {
+      "title": "Supplier",
+      "description": "Information about global suppliers.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "country": { "type": "string" },
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "verified": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "country", "categories"]
+    },
+    "RFQ": {
+      "title": "RFQ",
+      "description": "Request for Quotation from buyers.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "buyerName": { "type": "string" },
+        "country": { "type": "string" },
+        "material": { "type": "string" },
+        "quantity": { "type": "string" },
+        "status": { "type": "string", "enum": ["OPEN", "MATCHED", "CLOSED"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["buyerName", "material", "quantity"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Financial records for global trade settlements.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "amount": { "type": "number" },
+        "currency": { "type": "string" },
+        "status": { "type": "string", "enum": ["WAITING", "CLEARING", "COMPLETED"] },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "userId": { "type": "string" },
+        "type": { "type": "string", "enum": ["PAYMENT", "COMMISSION", "WITHDRAWAL"] }
+      },
+      "required": ["amount", "currency", "status", "userId"]
+    },
+    "Wallet": {
+      "title": "Wallet",
+      "description": "User digital wallet for trade revenue and payments.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "balance": { "type": "number" },
+        "currency": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "balance"]
+    },
+    "AgentStatus": {
+      "title": "AgentStatus",
+      "description": "Telemetry for autonomous agents.",
+      "type": "object",
+      "properties": {
+        "agentId": { "type": "string" },
+        "name": { "type": "string" },
+        "status": { "type": "string" },
+        "lastRun": { "type": "string", "format": "date-time" }
+      },
+      "required": ["agentId", "status"]
+    },
+    "User": {
+      "title": "User",
+      "description": "User account and profile configuration.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "phoneNumber": { "type": "string" },
+        "stripeAccountId": { "type": "string" },
+        "paypalEmail": { "type": "string" },
+        "settlementMethod": { "type": "string" },
+        "totalRevenue": { "type": "number" },
+        "isAdmin": { "type": "boolean" },
+        "role": { "type": "string", "enum": ["admin", "buyer", "supplier", "business_user"] },
+        "companyName": { "type": "string" },
+        "businessType": { "type": "string" },
+        "country": { "type": "string" },
+        "industry": { "type": "string" },
+        "productCategories": { "type": "string" },
+        "verificationStatus": { "type": "string", "enum": ["PENDING", "VERIFIED", "REJECTED"] },
+        "subscriptionPlan": { "type": "string" },
+        "subscriptionStatus": { "type": "string" }
+      },
+      "required": ["email"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles and RBAC claims."
+    },
+    "/suppliers/{supplierId}": {
+      "schema": "Supplier",
+      "description": "Verified supplier directory."
+    },
+    "/rfqs/{rfqId}": {
+      "schema": "RFQ",
+      "description": "Database of cross-border RFQs."
+    },
+    "/transactions/{txId}": {
+      "schema": "Transaction",
+      "description": "Financial ledger."
+    },
+    "/wallet/{userId}": {
+      "schema": "Wallet",
+      "description": "User balance records."
+    },
+    "/agents/{agentId}": {
+      "schema": "AgentStatus",
+      "description": "Agent grid telemetry."
+    }
+  }
+}

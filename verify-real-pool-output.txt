@@ -1,0 +1,41 @@
+[BRIDGE] Connecting via Unix Socket: /app/cloudsql/extended-synapse-j71nt:asia-southeast1:ai-studio-10e52740
+=== REAL COMMERCIAL POOL INSPECTION ===
+Total deals in DB: 8
+Deal ID: deal_test_1784794313188, Buyer: Alpha Global Spice Traders, Status: MATCH_READY, PaymentStatus: PENDING, CommissionEarned: 1250.00
+Deal ID: deal_2tlsg3762, Buyer: Global Retailer Sync, Status: NEGOTIATION, PaymentStatus: PENDING, CommissionEarned: 1500.00
+Deal ID: deal_s0yermylt, Buyer: Global Retailer Sync, Status: NEGOTIATION, PaymentStatus: PENDING, CommissionEarned: 1500.00
+Deal ID: deal_683gj4h4a, Buyer: Global Retailer Sync, Status: NEGOTIATION, PaymentStatus: PENDING, CommissionEarned: 1500.00
+Deal ID: deal_kk38izft0, Buyer: Global Retailer Sync, Status: NEGOTIATION, PaymentStatus: PENDING, CommissionEarned: 1500.00
+Deal ID: deal_opp_c172d9ef-6306-4db0-98ba-f1e6634516d8, Buyer: Agriculture Trade Corp (Asia-Pacific), Status: NEGOTIATION, PaymentStatus: PENDING, CommissionEarned: 4781.00
+Deal ID: deal_test_with_email, Buyer: Test Buyer LLC, Status: OPEN, PaymentStatus: PENDING, CommissionEarned: 0.00
+Deal ID: deal_wh8st2ufe, Buyer: Siemens Energy, Status: SETTLED, PaymentStatus: PAID, CommissionEarned: 24500.00
+Total lifecycles in DB: 9
+Deal ID: deal_test_with_email, Stage: RESPONSE_PENDING, ActionReason: Since the outreach has already been sent, the next step is to wait for the recipient's response or delivery confirmation. No immediate action is required until a reply is received or the follow-up threshold is met.
+Deal ID: deal_test_1784794313188, Stage: OUTREACH_READY, ActionReason: Contact research is complete, allowing the deal to advance to the OUTREACH_READY stage to finalize outreach templates and sequences.
+Deal ID: deal_s0yermylt, Stage: OUTREACH_SENT, ActionReason: The deal is currently in the OUTREACH_READY stage. The next logical business action is to dispatch the outreach campaign and transition the deal to the OUTREACH_SENT stage.
+Deal ID: deal_opp_c172d9ef-6306-4db0-98ba-f1e6634516d8, Stage: VERIFIED, ActionReason: The deal is currently in the DISCOVERED stage. The next logical step in the sales pipeline is to verify the collected deal details to transition the deal to the VERIFIED stage.
+Deal ID: deal_2tlsg3762, Stage: VERIFIED, ActionReason: The deal is in the DISCOVERED stage. Performing the recommended initial deal discovery and reconciliation is the necessary action to complete foundational work and advance the deal to the VERIFIED stage.
+Deal ID: deal_wh8st2ufe, Stage: PROVIDER_AUTH_BLOCKED, ActionReason: The deal is currently blocked because provider authentication is required to progress. We must wait for the integration to be re-authenticated before the deal can advance.
+Deal ID: deal_kk38izft0, Stage: QUALIFIED, ActionReason: The deal has been verified successfully. The next logical step in the pipeline is to qualify the deal to determine if it is a viable sales opportunity.
+Deal ID: deal_683gj4h4a, Stage: CONTACT_RESEARCH_PENDING, ActionReason: The deal is currently undergoing a legacy reconciliation and evaluation, which must complete before contact research can proceed.
+Deal ID: deal_1787201780806, Stage: VERIFIED, ActionReason: The deal has successfully transitioned to the DISCOVERED stage and is ready to undergo verification of commercial evidence.
+Total verified contacts in DB: 8
+Deal ID: deal_2tlsg3762, Company: Global Retailer Sync, Contact: null, VerificationStatus: CONTACT_NOT_FOUND
+Deal ID: deal_wh8st2ufe, Company: Siemens Energy, Contact: contact@siemens-energy.com, VerificationStatus: CONTACT_VERIFIED
+Deal ID: deal_opp_c172d9ef-6306-4db0-98ba-f1e6634516d8, Company: Agriculture Trade Corp (Asia-Pacific), Contact: null, VerificationStatus: CONTACT_NOT_FOUND
+Deal ID: deal_683gj4h4a, Company: Global Retailer Sync, Contact: null, VerificationStatus: CONTACT_NOT_FOUND
+Deal ID: deal_kk38izft0, Company: Global Retailer Sync, Contact: null, VerificationStatus: CONTACT_NOT_FOUND
+Deal ID: deal_test_with_email, Company: Test Buyer LLC, Contact: procurement@testbuyer.com, VerificationStatus: CONTACT_VERIFIED
+Deal ID: deal_s0yermylt, Company: Global Retailer Sync, Contact: null, VerificationStatus: CONTACT_VERIFIED
+Deal ID: deal_test_1784794313188, Company: Alpha Global Spice Traders, Contact: null, VerificationStatus: CONTACT_VERIFIED
+Total payments in DB: 8
+Payment ID: pay_wh8st2ufe, Amount: 490000.00, Commission: 24500.00, Status: PENDING, DataMode: null
+Payment ID: pay_myp3habfg, Amount: 30000.00, Commission: 1500.00, Status: PENDING, DataMode: null
+Payment ID: pay_2tlsg3762, Amount: 30000.00, Commission: 1500.00, Status: PENDING, DataMode: null
+Payment ID: pay_s0yermylt, Amount: 30000.00, Commission: 1500.00, Status: PENDING, DataMode: null
+Payment ID: pay_683gj4h4a, Amount: 30000.00, Commission: 1500.00, Status: PENDING, DataMode: null
+Payment ID: pay_kk38izft0, Amount: 30000.00, Commission: 1500.00, Status: PENDING, DataMode: null
+Payment ID: pay_25adc0f7, Amount: 490000.00, Commission: 24500.00, Status: COMPLETED, DataMode: LIVE
+Payment ID: pay_3b2ded66, Amount: 490000.00, Commission: 24500.00, Status: COMPLETED, DataMode: LIVE
+Total commissions in DB: 1
+Commission ID: comm_c227fead, DealId: deal_wh8st2ufe, Amount: 24500.00, Status: PAID, DataMode: LIVE
